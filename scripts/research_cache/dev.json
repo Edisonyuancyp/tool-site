@@ -6,6 +6,30 @@
     "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
   },
   {
+    "title": "Dev tool founders, how did you find your first users? (i will ...",
+    "snippet": "I’m building a developer tool that checks whether code changes break existing functionality. I’m comfortable with the technical side, but finding ...",
+    "link": "https://www.reddit.com/r/startups/comments/1x9z46t/dev_tool_founders_how_did_you_find_your_first/",
+    "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
+  },
+  {
+    "title": "Built a dev tool in a few hours using AI — no coding ...",
+    "snippet": "Title: Built a dev tool in a few hours using AI — no coding experience. Here's the product and the business model. Body: I don't code.",
+    "link": "https://www.reddit.com/r/microsaas/comments/1u9v7kf/built_a_dev_tool_in_a_few_hours_using_ai_no/",
+    "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
+  },
+  {
+    "title": "What do you do with dev tool commands?",
+    "snippet": "In any given project, one can have several actions you wish to do. Update dependencies, run tests, check for linter errors and so on. My question is about ...",
+    "link": "https://www.reddit.com/r/AskProgramming/comments/v0hi2s/what_do_you_do_with_dev_tool_commands/",
+    "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
+  },
+  {
+    "title": "How did you get your first users for a dev tool? Just ...",
+    "snippet": "Been lurking here for a while. I run a small AI job marketplace and the most annoying part to build was resume parsing, basically getting clean data ...",
+    "link": "https://www.reddit.com/r/SaaS/comments/1u93qmx/how_did_you_get_your_first_users_for_a_dev_tool/",
+    "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
+  },
+  {
     "title": "Built my first dev tool as a product designer and it fixes ...",
     "snippet": "Built my first dev tool as a product designer and it fixes something annoying about AI + CSS. Hello folks, I've been lurking around for a ...",
     "link": "https://www.reddit.com/r/OnlyAICoding/comments/1rwvnp8/built_my_first_dev_tool_as_a_product_designer_and/",
@@ -18,45 +42,21 @@
     "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
   },
   {
-    "title": "Dev tool founders, how did you find your first users? (i will ...",
-    "snippet": "I’m building a developer tool that checks whether code changes break existing functionality. I’m comfortable with the technical side, but finding ...",
-    "link": "https://www.google.com/goto?url=CAESngEBxCJF19i_-_A9bJqHlSuI33fWqi0Rv-qOuUQ5JzStfrvbqjzua7by1akdMzk-GsmkiJ8APwfXo86SmGDI2sAZGLKOtT0HCBVKPcyAEEtKB2xnwyqpqCtCXrUyRBalA7-2iMkZHFNZMA3MzgZiA_ZdoSia3LuRPQrAoDcpfaDVpvoMjgQEjDSgJj0O1v8b1w-yg_YFa9EynvSy85e8-w",
-    "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
-  },
-  {
     "title": "I built a dev tool! : r/rails",
     "snippet": "I built a dev tool and deployed it (graphops.tech). The tool can save you days and days if you are trying to understand a codebase or would ...",
-    "link": "https://www.google.com/goto?url=CAESgAEBxCJF1z_yKh1cupeC3MsqfDJ0eCon5VBbEBvh9xZM3izsIc90jMO_LZEao34f-N3KpejmXKnwMAf3MXcv-fY_s84sAFOAyCNWcZQ8Q_0BxY0y1xCr4VoFo27Cv57bKYossqQ1bkigNjR9yzJNPZ8wpPT6XaG5HRd8ChUeGTRndw",
+    "link": "https://www.reddit.com/r/rails/comments/1sp9pr6/i_built_a_dev_tool/",
     "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
   },
   {
-    "title": "How did you get your first users for a dev tool? Just ...",
-    "snippet": "Been lurking here for a while. I run a small AI job marketplace and the most annoying part to build was resume parsing, basically getting clean data ...",
-    "link": "https://www.google.com/goto?url=CAESnAEBxCJF1zpjNldkm_R7Yv6Q8hztWylVAPMezrUipAGc3JUFwdX-en6ukfUwePnphMbFDcQWeqY89zF0EufeKoQjV0Bxind1sAHoGOTdqAE5OtT0w98GFl4C6hA0zauA4UyywPhpwpPNOvLv9ZsKbuvW23f5si745akRuL5VWc_XU0B1utNmbL4g4LGHbito-F-ly3cCX-VtNZQ7kGM",
+    "title": "How I Vibe Coded a Dev Tool SaaS That Helped Others ...",
+    "snippet": "How I Vibe Coded a Dev Tool SaaS That Helped Others Earn While I Earned Too. I've been side-hustling for 3 years—freelance gigs, small tools ...",
+    "link": "https://www.reddit.com/r/vibecoding/comments/1m6cjo5/how_i_vibe_coded_a_dev_tool_saas_that_helped/",
     "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
   },
   {
-    "title": "What do you do with dev tool commands?",
-    "snippet": "In any given project, one can have several actions you wish to do. Update dependencies, run tests, check for linter errors and so on. My question is about ...",
-    "link": "https://www.google.com/goto?url=CAESmwEBxCJF13S4uB4ov-l7mAXonKaL7dO50Vk1XVhFbuf5H_RP9av8MdqCYgnwiMU5VXS1RJ5Gl6X3ckMNoOD6nApYN4Wut94Tilu028q6vfrK9TCRSh1mCn4Hy0Yt5eG-D2JGk8tBRYq8LuwfeRrPT0UuK9YULJ_ex2wbc91Atmj18NEonAHpJzI4zwp9zKgs1M9jRt5lrnULaXnksQ",
-    "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
-  },
-  {
-    "title": "how do you guys actually market a dev tool? : r/SaaS",
-    "snippet": "ok so i work full time and have a 1 yo, basically zero free time, but somehow spent the last few months building a PR review tool cause i tried coderabbit ...",
-    "link": "https://www.google.com/goto?url=CAESlwEBxCJF17z8YozBtAJi8JJyjCBgfsvdFFAlS1egOgNUfcQaPnqbt4JO2f7MLkmhRXqZOuDWQW7V9g_0bGT60IOsHBKr-D0lXV1-wfN6ErLhdjQEORl-ZVYXtzLIljzLS-DBEObWOy1TYJJ6KkIR4a8-r-1_ppxWcKv0gEsCuOIsa72MW0gRDDrrmAMQa40Ipx5fxhqzmK0E",
-    "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
-  },
-  {
-    "title": "Dev tool prototype: A dashboard to debug long-running agent ...",
-    "snippet": "Dev tool prototype: A dashboard to debug long-running agent loops (Better than raw console logs?) · How it works: · The Goal: A \"Mission Control\" ...",
-    "link": "https://www.google.com/goto?url=CAESnQEBxCJF16QFxqmDuevPLU1CtgI0_0XXr8w1iIm3DqWxQ8WqY2KXo54UcItiBAUXk3KNDV_8S4gD7VMInv0-8bjjmjsVA7RyDcPI65EAYLHp4LjClhjLjOpfToemVtlzu3FLKgPmD3fzeEKc6s0r6nu7k-ueQ6lKBhavslQyaBJC1xl0k0jlT6f3gHaMFnWb6uYxzNRVsnaoun63zaLT&gsessionid=EbygT7Gn7lUAGoKEzpL9m56AmGrQS8nqhq_iWwGyyk5fqY2Krs3cog",
-    "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
-  },
-  {
-    "title": "Just a little dev tool : r/BuildWithClaude",
-    "snippet": "I've been scared to share this, but here goes. · Just a little dev tool · Quick help, little confused on Pages setup · A little bit of Doompop I ...",
-    "link": "https://www.google.com/goto?url=CAESjgEBxCJF189X_s9e0eUnJdv5Hy0_jknHQKTQUVmr5MpQ-2s4xxErRps_B98a44QB9UIzSoiUt_5eBr7hAxnEfAVEp81zL_rb3-TeIEIUih92yTZfLVZ0pRw1oZXa5F02iWCx6Z4lLdfZr8QSxDpgMEG-RrySkPJubkelyLvh4LayJZDc_Gqa5zVPwJOlCjXk",
+    "title": "What's the dev tool or workflow trick that saved you ...",
+    "snippet": "What's the dev tool or workflow trick that saved you the most time, but nobody talks about? (AI included). Discussion. Everyone talks about ...",
+    "link": "https://www.reddit.com/r/aigamedev/comments/1wrtirz/whats_the_dev_tool_or_workflow_trick_that_saved/",
     "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
   },
   {
@@ -66,117 +66,57 @@
     "query": "site:reddit.com \"need a dev calculator\" OR \"looking for dev tool\""
   },
   {
-    "title": "Download Dev Calc -Developer Calculator 2.1.5 Android ...",
-    "snippet": "You can convert numeric to Bin, Oct, Dec, Hex immediately with Signed, Unsigned. Download the latest version of Dev Calc -Developer Calculator 2.1.5 to enjoy ...",
-    "link": "https://apkpure.com/dev-calc-developer-calculator/com.coconuts.devcalc/download",
-    "query": "site:quora.com \"best dev calculator\" OR \"how to calculate dev\""
-  },
-  {
-    "title": "Dev Calc -Developer Calculator - Free App for Android",
-    "snippet": "Dev Calc -Developer Calculator is a free productivity app developed by Coconuts Develop that has 10000+ downloads.",
-    "link": "https://www.appbrain.com/app/dev-calc-developer-calculator/com.coconuts.devcalc",
-    "query": "site:quora.com \"best dev calculator\" OR \"how to calculate dev\""
-  },
-  {
-    "title": "Mastering Std Dev Calculation for Better Data Insights",
-    "snippet": "1. Calculate the Mean (Average) · 2. Calculate Deviations from the Mean · 3. Square Each Deviation · 4. Sum the Squared Deviations · 5. Calculate ...",
-    "link": "https://deedee-winston70.blogspot.com/2025/04/?to=how-to-calculate-stdev.html",
-    "query": "site:quora.com \"best dev calculator\" OR \"how to calculate dev\""
-  },
-  {
-    "title": "DevCalc - Software developer's calculator, for Android",
-    "snippet": "Software developer's calculator, for Android. Features: Convert between binary, decimal and hexadecimal; Toggle bits with a tap; Bitwise operations (OR, ...",
-    "link": "https://www.google.com/goto?url=CAESXQHEIkXXpNShTLkRmqeXYaEGVobJmIzqJvzN64IZ9PLcacq9AXcNjQLFdt6WghHc9asBqwV2qmxl2f8wFTpoHhSCtWTvyeei55pHNdrHW5jMXT0tHYDdxyfkJHqHjg",
-    "query": "site:quora.com \"best dev calculator\" OR \"how to calculate dev\""
-  },
-  {
-    "title": "Dev Calc -Developer Calculator",
-    "snippet": "This is a calculator app to help System Developers and Programmers. Convert numeric to binary, octal, decimal, hex immediately.",
-    "link": "https://play.google.com/store/apps/details?id=com.coconuts.devcalc&hl=ln",
-    "query": "site:quora.com \"best dev calculator\" OR \"how to calculate dev\""
-  },
-  {
-    "title": "Average Standard Deviation Calculator APK for Android",
-    "snippet": "Overall, Average Standard Deviation Calculator is a reliable and user-friendly tool for calculating average and standard deviation effortlessly.",
-    "link": "https://www.google.com/goto?url=CAESggEBxCJF15n-C0NUbBSNiDYUvUryEV9aLg_GoLfrJa95-zFe1RIJRLj5wgThzg7a-zyMWInSl1bbGOEFC-KkqAmtuD8nnMtxiyhQYwoOKFGf5xaPPqanAyTf3LVaPguM50ShsHm8_4lejDkPXkUUtAQh5RzbglepkSgNx3ubpoV9jQip",
-    "query": "site:quora.com \"best dev calculator\" OR \"how to calculate dev\""
-  },
-  {
-    "title": "What is the best calculator for app compatybility?",
-    "snippet": "What is the best calculator for program compatybility? for example: games, math stuff and others. Mostly games hehe.",
-    "link": "https://www.google.com/goto?url=CAESpQEBxCJF1zhGE6W5iY9uN2RHa6S48xfC3rBF7ZKh7_nzpeSGJj5q3AysnFpiTSGtfNb0ql_-iIBm5cWULdlwx4BrpXTxDMrE7ze3RGEb0nr3JgcZHqZI2LLL9N-EdWOz5TSgP4Iz-aI3Q1GFA_xjaaQ8YMSOsXpSvudf1QNhqgnVcWlKp30r8IxxkQ0MFDEjut-Ow9y48f-sbec0vMql2XrrgNrMitw",
-    "query": "site:quora.com \"best dev calculator\" OR \"how to calculate dev\""
-  },
-  {
-    "title": "Dev Calc -Developer Calculator - You Might Also Like",
-    "snippet": "‎Dev Calc -Developer Calculator. Geek's hexadecimal calculator Comfy calculator for coders. Calculator Many calculators in one app",
-    "link": "https://www.google.com/goto?url=CAESmAEBxCJF14tvb5nfDByeScIuEfQ6g6fhL_lVSfzmc-fZa5fjJAgff2oj4BF3BHj1t2gD5HrZXlgR-FRVxaoExYX79peko9g6eahGWhTArhBqV4mCRNwsRic2OZpeyYzGG3bj4vbkpklhTU9x49PUsMEnGMqhMeAt4cpa27CLbBWkknscwHJ1Y0t-hZ2E6u9c2_7swXJOT9kQqw",
-    "query": "site:quora.com \"best dev calculator\" OR \"how to calculate dev\""
-  },
-  {
-    "title": "Standard Deviation Scientific Calculator: Accurate & Fast",
-    "snippet": "Quickly calculate standard deviation with our easy-to-use scientific calculator. Perfect for students, researchers, and professionals.",
-    "link": "https://www.google.com/goto?url=CAESjAEBxCJF1wmL-yGjQu9rnMbTtDbm8NdWbReFxLW0vYGZ0YDhV86GTZE6G1VlHvDMSdvrHqUWC_lfUvPXJxbOrTeHrmvKh2z5Yddln1Cuo-1ORg8cp3RBQV5PTNjtP4Y55fhoUT8qEioW4PDG5u7Yb5Qpb7ZtgUQfmdjy8hsq8lhFzvVQ655JfGWtlAEStw",
-    "query": "site:quora.com \"best dev calculator\" OR \"how to calculate dev\""
-  },
-  {
-    "title": "Dev Calc -Developer Calculator",
-    "snippet": "This is a calculator app to help System Developers and Programmers. Convert numeric to binary, octal, decimal, hex immediately. You can set ...",
-    "link": "https://play.google.com/store/apps/details?id=com.coconuts.devcalc&hl=en_AU",
-    "query": "site:quora.com \"best dev calculator\" OR \"how to calculate dev\""
-  },
-  {
-    "title": "how to account for a mix of pure, normal and impure nodes?",
-    "snippet": "For example, I am using the following calculator: https://satisfactory.greeny.dev/calculator Is there a way to change it from the \"all or",
-    "link": "https://www.reddit.com/r/SatisfactoryGame/comments/bx4fst/calculators_how_to_account_for_a_mix_of_pure/",
+    "title": "Standard Deviation Calculator",
+    "snippet": "Our Standard Deviation Calculator allows you to calculate both population and sample standard deviation. It also provides the mean, variance, ...",
+    "link": "https://science-spectrum.com/standard-deviation-calculator/",
     "query": "\"dev calculator\" \"I wish\" OR \"why doesn't\" OR \"is there a way\""
   },
   {
-    "title": "Bear (@brainofbear) / X",
-    "snippet": "Nice App Dev Calculator... I got an email today from Taylor Moore at ... I have to say I wish I cd justify your biz plan with my company: get the ...",
-    "link": "https://x.com/brainofbear",
+    "title": "The standard deviation is close, but not correct. : r/rstats",
+    "snippet": "So in my class, I need to write some code for standard deviation and then test if we got it right with sd(). However, my number is a little ...",
+    "link": "https://www.reddit.com/r/rstats/comments/10k8l95/the_standard_deviation_is_close_but_not_correct/",
     "query": "\"dev calculator\" \"I wish\" OR \"why doesn't\" OR \"is there a way\""
   },
   {
-    "title": "All Time - Greenheart Games Forum",
-    "snippet": "Game dev calculator · Game Dev Tycoon. 1, 3921, July 14, 2013. Pre-Order Mod or ... Is There a way to end the game? Game Dev Tycoon. 5, 1406, January 18, 2014.",
-    "link": "https://forum.greenheartgames.com/top?page=62&per_page=50",
+    "title": "I built a calculator that doesn't calculate anything. Every result is ...",
+    "snippet": "A calculator doesn't actually “know” that 9 + 10 should equal 19. It follows a set of instructions written by programmers.",
+    "link": "https://www.instagram.com/reel/DfVk0vfx8S3/",
     "query": "\"dev calculator\" \"I wish\" OR \"why doesn't\" OR \"is there a way\""
   },
   {
-    "title": "Calculator (Stuck in 2x2x2 operation)",
-    "snippet": "... dev calculator example crashes on selecting operation · 2 · Objective-C Double ... Why doesn't DRA contain the final reason for Eve having eaten the ...",
-    "link": "https://www.google.com/goto?url=CAESjQEBxCJF19rf7kw7J7hv3rXBLa55g0VzaqIU5aqhQ9Vf7FOG_2cMdH_gTpnunOF3iKjhMnYOgOFEzvaUQEUGDtjvoyPBqFvNPzMxNKahkTvsMBFrybO2dssJ__6ZZLuk7mXec3zgHFh-PAMtw5efvykn06O_DwEToEppDN1QaUP7AkD17Je4Cqzk17Yh7_w",
+    "title": "Fully and manually calculate standard deviation",
+    "snippet": "I'm trying to compute σ = 37.7596 - the exercise in my assignment states that full manual calculation of the standard deviation is required - ...",
+    "link": "https://mathforums.com/t/fully-and-manually-calculate-standard-deviation.370582/",
     "query": "\"dev calculator\" \"I wish\" OR \"why doesn't\" OR \"is there a way\""
   },
   {
-    "title": "Student Voices: 551 Reflections",
-    "snippet": "I wish we spent more time… Thank you for another amazing year of furthering my knowledge of Web Dev Design! I was very fond of our platform game we created ...",
-    "link": "https://www.google.com/goto?url=CAESYwHEIkXXIwkIdXV5ihhrYS6dgcyDWDU_E6KPpFlTlY6KXPe663xLBwhOCCC1J5GOzVioKlrzk5bjz-lYeVcvHsZ5p9vP_DT4A5Vck82Y8QLGtM2jMk8uK1r3aiq4GwAYgHicXw",
+    "title": "How to: Find STANDARD DEVIATION on a calculator",
+    "snippet": "This video demonstrates how to calculate standard deviation on a calculator Current deal on the newer version on this calculator (£5 in UK, ...",
+    "link": "https://www.youtube.com/watch?v=dTYSBbUdVfs",
     "query": "\"dev calculator\" \"I wish\" OR \"why doesn't\" OR \"is there a way\""
   },
   {
-    "title": "the Chinese Four Pillars system, in continuous use for over a ...",
-    "snippet": "... dev/calculator #BaZi ... Find your Day Master free: https://muqing-fate.pages.dev/calculator ... Is there a way to save the chart if useful god ...",
-    "link": "https://www.google.com/goto?url=CAESZQHEIkXXN9YpnQzxHmMo0NibLXOND7iklftiRIVyrs6mDkOkVjn9P8--2k9KEWBI6-wwmCSJiEpj3I7PhB7fTNEO6fc14WXbU4WzuDSIb4LymeqJoEexOuL_zatFvPeY0uEAbAHd",
+    "title": "Mean and Standard Deviation of Ungrouped Data",
+    "snippet": "Singapore Secondary School #Mathematics #IPMath by My Masterclass In this video: - How to use calculator to find mean and standard deviation ...",
+    "link": "https://www.youtube.com/watch?v=rofbe2ey5o0",
     "query": "\"dev calculator\" \"I wish\" OR \"why doesn't\" OR \"is there a way\""
   },
   {
-    "title": "A Useless Bug in a Calculator - Limited Interest",
-    "snippet": "I wish it was because it is my favourite basic scientific calculator. I first got it when I went to high school and it has served me well ...",
-    "link": "https://www.google.com/goto?url=CAESYwHEIkXXTNdNv9YD2uZX_5QUoTcAIbQFL0-5yd_OZvNjRX9PBr7uI2FbE9L3ueY9CDR5rlxDwtbXkya8OTNnyPcaay5prOQBgf5mBcVUZ3-_EV6x1pjESW0SLIXbYfj8meLdqQ",
+    "title": "Standard deviation calculator",
+    "snippet": "Hi, I often calculate standard deviation when solving statistics exercises, and this calculation it quite tedious.",
+    "link": "https://mathhelpforum.com/t/standard-deviation-calculator.257844/",
     "query": "\"dev calculator\" \"I wish\" OR \"why doesn't\" OR \"is there a way\""
   },
   {
-    "title": "Did you know there's a “Golden Couple” rule in Chinese ...",
-    "snippet": "Is there a way to save the chart if useful god (like wood) is not in the chart and not in upcoming luck pillars? Too much earth makes me ...",
-    "link": "https://www.google.com/goto?url=CAESaAHEIkXXEBDKubi1PN7iL5I6URAMjXXM2YVBZLGVHD91yWtyRwNFOLywAkPk_MlhGXnCbJqwokA5v5lXuy6CyLd5E4ccY42iXgJBEIRg9NayYN6ItLyFWXEaF6cqPgOjrnJvi7i9qBXc&gsessionid=_ubXD5ifG1uUhPXmdbxNSOcL9RO73H8SSgInqTiqnm8ns3mX1Ymyeg",
+    "title": "Calculator Technique Standard Deviation #calculatortricks ...",
+    "snippet": "Calculator Technique in finding the Standard Deviation (Statistics)",
+    "link": "https://www.youtube.com/shorts/XFCH50rdVOo",
     "query": "\"dev calculator\" \"I wish\" OR \"why doesn't\" OR \"is there a way\""
   },
   {
-    "title": "Dev Kit",
-    "snippet": "Freelance Developer Proposal Rate Kit SOW Packages Web Dev Calculator ... I wish they had this kit 20 years ago! Can't wait to hook it up to an APC ...",
-    "link": "https://www.google.com/goto?url=CAESYAHEIkXXegztjThIPCyeYNeaEhjLmjkPysOUvniY3nehoCPhn0525BrUTyobJNDNC5rO_111ezEsvzjLPThutkBvnEURxvFD4Rhbj--V2CkXWQtqCE43m3bQAodp4Hi5Fw",
+    "title": "Unsure Calculator",
+    "snippet": "The Unsure Calculator is an online tool that lets you calculate with numbers you're not sure about.",
+    "link": "https://filiph.github.io/unsure/",
     "query": "\"dev calculator\" \"I wish\" OR \"why doesn't\" OR \"is there a way\""
   }
 ]
