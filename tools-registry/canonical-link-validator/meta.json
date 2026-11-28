@@ -22,7 +22,8 @@
     "check canonical tag online",
     "check canonical url",
     "check canonical url online",
-    "canonical tag code"
+    "canonical tag code",
+    "seo schema validation"
   ],
   "category": "SEO",
   "urlPath": "/tools/seo/canonical-link-validator",
