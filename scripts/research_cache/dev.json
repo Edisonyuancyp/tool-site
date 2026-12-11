@@ -1,56 +1,62 @@
 [
   {
-    "title": "Dev Tool Selector",
-    "snippet": "Search Development Tools Selector (DTS) by device number to find the development tools that support a particular device. To search by board or application, ...",
-    "link": "https://www.microchip.com/en-us/development-tools-tools-and-software/devtoolselector",
-    "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
-  },
-  {
-    "title": "What ServiceNow dev tool or app do you wish existed?",
-    "snippet": "If you could add one developer-focused tool, utility, or custom app inside ServiceNow, what would it do? Something to save time, reduce pain, ...",
-    "link": "https://www.reddit.com/r/servicenow/comments/1po518v/what_servicenow_dev_tool_or_app_do_you_wish/",
-    "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
-  },
-  {
-    "title": "Dev tool exercise | Adobe Workfront",
-    "snippet": "Open the Dev tool by typing F12 or function F12. Or you can click the three-dot menu in the Chrome address bar and navigate to Developer Tools.",
-    "link": "https://experienceleague.adobe.com/en/docs/workfront-learn/tutorials-workfront/fusion/troubleshooting-and-error-handling/devtool",
-    "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
-  },
-  {
-    "title": "Dev Tool them ALL!",
-    "snippet": "Dev Tool them ALL! · I like this Backend · DevTools Waterfall Deep Dive - Diagnose Your Backend and Improve the Frontend User Experience · Demystifying the Browser ...",
-    "link": "https://www.youtube.com/playlist?list=PLQnljOFTspQX9U79P6eD_V9USIUTE9yAD",
-    "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
-  },
-  {
-    "title": "Not Another Dev Tool - by Jordan Schneider and Athena",
-    "snippet": "Perhaps you are about to team up with another developer to build another dev tool ... Perhaps you are about to team up with another developer to ...",
-    "link": "https://www.chinatalk.media/p/my-favorite-person-needs-a-cofounder",
-    "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
-  },
-  {
     "title": "Dev tool founders, how did you find your first users? (i will ...",
     "snippet": "I’m building a developer tool that checks whether code changes break existing functionality. I’m comfortable with the technical side, but finding ...",
     "link": "https://www.reddit.com/r/startups/comments/1x9z46t/dev_tool_founders_how_did_you_find_your_first/",
     "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
   },
   {
-    "title": "T3 Code is the AI dev tool for real dev work - @theo",
-    "snippet": "T3 Code is the AI dev tool for real dev work.",
-    "link": "https://x.com/theo/status/2086559870300676203",
+    "title": "[Question] Is it possible to use chrome devtool protocol ...",
+    "snippet": "Has anyone done something like developing your own dev tool? How can I get access to the network tab? I have seen tutorials about making my own ...",
+    "link": "https://www.reddit.com/r/webscraping/comments/155fpji/question_is_it_possible_to_use_chrome_devtool/",
     "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
   },
   {
-    "title": "Web Messaging Dev Tool | Legacy Dev Forum Posts",
-    "snippet": "Is there any plan to add a Web Messaging Dev Tool like there is for Chat? https://developer.genesys.cloud/developer-tools/#/webchat. Or is there ...",
-    "link": "https://community.genesys.com/discussion/web-messaging-dev-tool",
+    "title": "how do you guys actually market a dev tool? : r/SaaS",
+    "snippet": "ok so i work full time and have a 1 yo, basically zero free time, but somehow spent the last few months building a PR review tool cause i tried coderabbit ...",
+    "link": "https://www.reddit.com/r/SaaS/comments/1u8noka/how_do_you_guys_actually_market_a_dev_tool/",
     "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
   },
   {
-    "title": "AI Is a Dev Tool, Not a Prod Tool. Friends Don't Let Friends ...",
-    "snippet": "... dev tool, not a prod tool. Friends don't let friends code in production. That's what dev is for anyway. Clip from my Fabric + Claude Code ...",
-    "link": "https://www.youtube.com/shorts/N8aWf4fVJTA",
+    "title": "Countering the other post, what's the best dev tool you've ...",
+    "snippet": "2ish hours ago there was a post asking about the worst dev tools you've worked with. What are the best experiences? Awesome DX, pleasure to work with, ...",
+    "link": "https://www.reddit.com/r/webdev/comments/1hlnenf/countering_the_other_post_whats_the_best_dev_tool/",
+    "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
+  },
+  {
+    "title": "how do i access dev tools : r/outside",
+    "snippet": "i have been trying to install a mod but it doesn't work :(",
+    "link": "https://www.reddit.com/r/outside/comments/1b4nz9v/how_do_i_access_dev_tools/",
+    "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
+  },
+  {
+    "title": "Built the SFMC dev tool I always wanted to exist",
+    "snippet": "Built the SFMC dev tool I always wanted to exist ... Three weeks ago I asked myself: \"Why does checking which automations write to a specific DE ...",
+    "link": "https://www.reddit.com/r/marketingcloud/comments/1syv3ok/built_the_sfmc_dev_tool_i_always_wanted_to_exist/",
+    "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
+  },
+  {
+    "title": "Dear Web Developers : The Chrome Dev Tool you are ...",
+    "snippet": "Dear Developers : The Chrome Dev Tool you are missing : FEAT Recorder · Devtools Pro: The Basics of Chrome Developer Tools · Python And Tableau: ...",
+    "link": "https://www.reddit.com/r/webdevelopment/comments/wcub5e/dear_web_developers_the_chrome_dev_tool_you_are/",
+    "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
+  },
+  {
+    "title": "Any other dev tool founders here? : r/SaaS",
+    "snippet": "I’ve been building a dev tool for the past few months and just finished the first version. One thing I didn’t expect as a solo founder is how different ...",
+    "link": "https://www.reddit.com/r/SaaS/comments/1rutzaq/any_other_dev_tool_founders_here/",
+    "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
+  },
+  {
+    "title": "I built a 4-in-1 dev tool Chrome extension — JSON, Regex, ...",
+    "snippet": "I built a 4-in-1 dev tool Chrome extension — JSON, Regex, Base64, Color (just approved!) · Comments Section.",
+    "link": "https://www.reddit.com/r/devtools/comments/1vabdnt/i_built_a_4in1_dev_tool_chrome_extension_json/",
+    "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
+  },
+  {
+    "title": "I built a dev tool! : r/rails",
+    "snippet": "I built a dev tool and deployed it (graphops.tech). The tool can save you days and days if you are trying to understand a codebase or would ...",
+    "link": "https://www.reddit.com/r/rails/comments/1sp9pr6/i_built_a_dev_tool/",
     "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
   },
   {
@@ -72,33 +78,15 @@
     "query": "\"dev calculator\" \"I wish\" OR \"why doesn't\" OR \"is there a way\""
   },
   {
-    "title": "Calculator (Stuck in 2x2x2 operation)",
-    "snippet": "... dev calculator example crashes on selecting operation · 2 · Objective-C Double ... Why doesn't DRA contain the final reason for Eve having eaten the ...",
-    "link": "https://stackoverflow.com/questions/12015556/calculator-stuck-in-2x2x2-operation",
+    "title": "Sitemap",
+    "snippet": "Std Dev Calculator ... Energy-Efficient Homes: Are They Worth the Investment in Indiana? How to Handle a Low Appraisal in Today's Market · What I Wish Every First ...",
+    "link": "https://anniescottrealty.com/sitemap",
     "query": "\"dev calculator\" \"I wish\" OR \"why doesn't\" OR \"is there a way\""
   },
   {
-    "title": "Website Development Proposal - Etsy - Page 2",
-    "snippet": "Freelance Developer Proposal Rate Kit SOW Packages Web Dev Calculator. $29.00. Digital Download. Add to Favorites ... \" I wish I had these templates sooner!! The ...",
-    "link": "https://www.etsy.com/market/website_development_proposal?page=2",
-    "query": "\"dev calculator\" \"I wish\" OR \"why doesn't\" OR \"is there a way\""
-  },
-  {
-    "title": "All Time - Greenheart Games Forum",
-    "snippet": "Game dev calculator · Game Dev Tycoon. 1, 3921, July 14, 2013. Pre-Order Mod or ... Is There a way to end the game? Game Dev Tycoon. 5, 1406, January 18, 2014.",
-    "link": "https://forum.greenheartgames.com/top?page=62&per_page=50",
-    "query": "\"dev calculator\" \"I wish\" OR \"why doesn't\" OR \"is there a way\""
-  },
-  {
-    "title": "Student Voices: 551 Reflections",
-    "snippet": "I wish we spent more time… Thank you for another amazing year of furthering my knowledge of Web Dev Design! I was very fond of our platform game we created ...",
-    "link": "https://www.myteklab.com/testimonials/",
-    "query": "\"dev calculator\" \"I wish\" OR \"why doesn't\" OR \"is there a way\""
-  },
-  {
-    "title": "the Chinese Four Pillars system, in continuous use for over a ...",
-    "snippet": "... dev/calculator #BaZi ... Find your Day Master free: https://muqing-fate.pages.dev/calculator ... Is there a way to save the chart if useful god ...",
-    "link": "https://www.instagram.com/p/Db2PXY_mbvr/",
+    "title": "How to remove .html URL endings and configure redirects ...",
+    "snippet": "dev/calculator. But from reading the documentation it seems hosting ... Is there a way to remove the .html extensions in Hosting ...",
+    "link": "https://stackoverflow.com/questions/62380765/how-to-remove-html-url-endings-and-configure-redirects-in-firebase",
     "query": "\"dev calculator\" \"I wish\" OR \"why doesn't\" OR \"is there a way\""
   },
   {
@@ -108,9 +96,27 @@
     "query": "\"dev calculator\" \"I wish\" OR \"why doesn't\" OR \"is there a way\""
   },
   {
+    "title": "Student Voices: 551 Reflections",
+    "snippet": "I wish we spent more time… Thank you for another amazing year of furthering my knowledge of Web Dev Design! I was very fond of our platform game we created ...",
+    "link": "https://www.myteklab.com/testimonials/",
+    "query": "\"dev calculator\" \"I wish\" OR \"why doesn't\" OR \"is there a way\""
+  },
+  {
     "title": "Did you know there's a “Golden Couple” rule in Chinese ...",
     "snippet": "Is there a way to save the chart if useful god (like wood) is not in the chart and not in upcoming luck pillars? Too much earth makes me ...",
     "link": "https://www.instagram.com/reel/DdWzfOuzIVK/",
+    "query": "\"dev calculator\" \"I wish\" OR \"why doesn't\" OR \"is there a way\""
+  },
+  {
+    "title": "Dev Kit",
+    "snippet": "Freelance Developer Proposal Rate Kit SOW Packages Web Dev Calculator ... I wish they had this kit 20 years ago! Can't wait to hook it up to an APC ...",
+    "link": "https://www.etsy.com/market/dev_kit",
+    "query": "\"dev calculator\" \"I wish\" OR \"why doesn't\" OR \"is there a way\""
+  },
+  {
+    "title": "The Tartarian Zodiac for 2026. The year of the Fire Horse. ...",
+    "snippet": "I wish you all nothing but health, wealth and freedom in 2026 and ... Get your free 2026 reading: https://muqing-fate.pages.dev/calculator",
+    "link": "https://www.instagram.com/p/DSyV-cfkqh_/?hl=en",
     "query": "\"dev calculator\" \"I wish\" OR \"why doesn't\" OR \"is there a way\""
   }
 ]
