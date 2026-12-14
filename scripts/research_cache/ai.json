@@ -1,14 +1,20 @@
 [
   {
-    "title": "A FREE token cost calculator and cost comparison tool for ...",
-    "snippet": "A FREE token cost calculator and cost comparison tool for different models. Resources.",
-    "link": "https://www.reddit.com/r/ChatGPT/comments/1kubl8e/a_free_token_cost_calculator_and_cost_comparison/",
+    "title": "'Token Counter' app to get number of tokens in local files. ...",
+    "snippet": "r/LocalLLaMA ... I built a free set of browser tools for AI agents: cost calculator, permission checklist, prompt templates, token counter.",
+    "link": "https://www.reddit.com/r/LocalLLaMA/comments/1frby45/token_counter_app_to_get_number_of_tokens_in/",
     "query": "site:reddit.com (r/ChatGPT OR r/ClaudeAI OR r/LocalLLaMA OR r/OpenAI) \"token counter\" OR \"cost calculator\" OR \"prompt tool\""
   },
   {
-    "title": "Real web-based token counter tool (using tokenizers)",
-    "snippet": "Last month I had to analyze the token counter usage to optimize the OpenClaw initial prompt for local models.",
-    "link": "https://www.reddit.com/r/LocalLLM/comments/1vn7by1/real_webbased_token_counter_tool_using_tokenizers/",
+    "title": "If we only had this token counter in Claude chat interface",
+    "snippet": "I end up copying the page and then going to this third-party site that has a token counter for anthropic and doing it that way, and it is a ...",
+    "link": "https://www.reddit.com/r/ClaudeAI/comments/1gx6n8p/if_we_only_had_this_token_counter_in_claude_chat/",
+    "query": "site:reddit.com (r/ChatGPT OR r/ClaudeAI OR r/LocalLLaMA OR r/OpenAI) \"token counter\" OR \"cost calculator\" OR \"prompt tool\""
+  },
+  {
+    "title": "ChatGPT token counter",
+    "snippet": "I've made a token counter for ChatGPT as a function in a Chrome extension. Counting tokens is a computationally expensive task, ...",
+    "link": "https://www.reddit.com/r/ChatGPT/comments/1mssnoc/chatgpt_token_counter/",
     "query": "site:reddit.com (r/ChatGPT OR r/ClaudeAI OR r/LocalLLaMA OR r/OpenAI) \"token counter\" OR \"cost calculator\" OR \"prompt tool\""
   },
   {
@@ -18,33 +24,21 @@
     "query": "site:reddit.com (r/ChatGPT OR r/ClaudeAI OR r/LocalLLaMA OR r/OpenAI) \"token counter\" OR \"cost calculator\" OR \"prompt tool\""
   },
   {
-    "title": "'Token Counter' app to get number of tokens in local files. ...",
-    "snippet": "'Token Counter' app to get number of tokens in local files. Supports various models. Other · r/LocalLLaMA - 'Token Counter' app to get number ...",
-    "link": "https://www.reddit.com/r/LocalLLaMA/comments/1frby45/token_counter_app_to_get_number_of_tokens_in/",
+    "title": "Ok. I counted the tokens and responses in a fresh ...",
+    "snippet": "I then copy pasted ALL responses from Claude into the same two token counters. Token counter calculated approximately 12,965 tokens from Claude.",
+    "link": "https://www.reddit.com/r/ClaudeAI/comments/1hv8ybq/ok_i_counted_the_tokens_and_responses_in_a_fresh/",
     "query": "site:reddit.com (r/ChatGPT OR r/ClaudeAI OR r/LocalLLaMA OR r/OpenAI) \"token counter\" OR \"cost calculator\" OR \"prompt tool\""
   },
   {
-    "title": "simple GPT to compare prompting costs of different LLM ...",
-    "snippet": "... cost-calculator · CrowdGPT - The collaborative LLM · r/LocalLLaMA. • 12d ... I'm building a local LLM that actually gets better the longer I use ...",
-    "link": "https://www.reddit.com/r/LocalLLaMA/comments/1cwawe2/simple_gpt_to_compare_prompting_costs_of/",
+    "title": "Claude Web - why no token counter? : r/ClaudeAI",
+    "snippet": "Hi. It was probably asked before but I can’t find one via search. Why does Claude Web have no token counter per chat? Alexcodes.app does have that ...",
+    "link": "https://www.reddit.com/r/ClaudeAI/comments/1ncod1b/claude_web_why_no_token_counter/",
     "query": "site:reddit.com (r/ChatGPT OR r/ClaudeAI OR r/LocalLLaMA OR r/OpenAI) \"token counter\" OR \"cost calculator\" OR \"prompt tool\""
   },
   {
-    "title": "I built a free ChatGPT Token Counter extension for ...",
-    "snippet": "I built a free ChatGPT Token Counter extension for developers · counts tokens quickly · helps estimate prompt size before sending · useful for ...",
-    "link": "https://www.reddit.com/r/chrome_extensions/comments/1v2oqt4/i_built_a_free_chatgpt_token_counter_extension/",
-    "query": "site:reddit.com (r/ChatGPT OR r/ClaudeAI OR r/LocalLLaMA OR r/OpenAI) \"token counter\" OR \"cost calculator\" OR \"prompt tool\""
-  },
-  {
-    "title": "Hey so, I made a kinda local multimodal token counter, I'd ...",
-    "snippet": "Title says it all, just pushed a proper token counter since I needed one, it might be full of bugs and need fixes so I'm looking for ...",
-    "link": "https://www.reddit.com/r/LocalLLaMA/comments/1qr17er/hey_so_i_made_a_kinda_local_multimodal_token/",
-    "query": "site:reddit.com (r/ChatGPT OR r/ClaudeAI OR r/LocalLLaMA OR r/OpenAI) \"token counter\" OR \"cost calculator\" OR \"prompt tool\""
-  },
-  {
-    "title": "I created an LLM Token/Cost Calculator : r/webdev",
-    "snippet": "I built a free AI API cost calculator — compare pricing across 32 LLM models. 0. 3 ...",
-    "link": "https://www.reddit.com/r/webdev/comments/1jy6qgl/i_created_an_llm_tokencost_calculator/",
+    "title": "Claude uses 25-84% more tokens than GPT on the same ...",
+    "snippet": "In Claude Code token counter is gone · r/ClaudeCode. • 6mo ago. In Claude Code token counter is gone. 0. 5. [Discussion] What's your \"acceptable ...",
+    "link": "https://www.reddit.com/r/ClaudeAI/comments/1y0g1m1/claude_uses_2584_more_tokens_than_gpt_on_the_same/",
     "query": "site:reddit.com (r/ChatGPT OR r/ClaudeAI OR r/LocalLLaMA OR r/OpenAI) \"token counter\" OR \"cost calculator\" OR \"prompt tool\""
   },
   {
@@ -54,33 +48,39 @@
     "query": "site:reddit.com (r/ChatGPT OR r/ClaudeAI OR r/LocalLLaMA OR r/OpenAI) \"token counter\" OR \"cost calculator\" OR \"prompt tool\""
   },
   {
-    "title": "Calculate the exact cost of every OpenAI API call",
-    "snippet": "r/OpenAI - How do these apps afford the api costs? I mean ... I built a free AI API cost calculator — compare pricing across 32 LLM models.",
-    "link": "https://www.reddit.com/r/madeinpython/comments/1kbbhis/calculate_the_exact_cost_of_every_openai_api_call/",
+    "title": "I built a free ChatGPT Token Counter extension for ...",
+    "snippet": "I built a free ChatGPT Token Counter extension for developers · missing features · UX improvements · support for more models · accuracy and ...",
+    "link": "https://www.reddit.com/r/chrome_extensions/comments/1v2oqt4/i_built_a_free_chatgpt_token_counter_extension/",
+    "query": "site:reddit.com (r/ChatGPT OR r/ClaudeAI OR r/LocalLLaMA OR r/OpenAI) \"token counter\" OR \"cost calculator\" OR \"prompt tool\""
+  },
+  {
+    "title": "Subscription vs API cost Calculator : r/OpenAI",
+    "snippet": "Subscription vs API cost Calculator. Project.",
+    "link": "https://www.reddit.com/r/OpenAI/comments/1dox7nn/subscription_vs_api_cost_calculator/",
     "query": "site:reddit.com (r/ChatGPT OR r/ClaudeAI OR r/LocalLLaMA OR r/OpenAI) \"token counter\" OR \"cost calculator\" OR \"prompt tool\""
   },
   {
     "title": "Suggest a prompt optimizer/improver tool",
-    "snippet": "OpenAI just dropped a free Prompt Optimizer Tool for ChatGPT 5 and it's legit. 260. 12. I created an AI-Powered automated LLM Prompt Optimizer.",
+    "snippet": "Suggest a prompt optimizer/improver tool ... I wrote quite good and working prompt for Llama 3.3 70B. This prompt extracts some structured info ( ...",
     "link": "https://www.reddit.com/r/PromptEngineering/comments/1ib7loc/suggest_a_prompt_optimizerimprover_tool/",
     "query": "site:reddit.com \"prompt cost\" OR \"token cost\" OR \"context window\" OR \"prompt splitter\" OR \"prompt optimizer\" tool"
   },
   {
     "title": "Built a free AI prompt optimizer tool that helps write better ...",
-    "snippet": "Built a free AI prompt optimizer tool that helps write better prompts ... Anyone try the official OPEN AI GPT5 prompt optimizer tool. 2. 3 ...",
+    "snippet": "Built a free AI prompt optimizer tool that helps write better prompts. Tips and Tricks. I built a simple tool that optimizes your AI prompts ...",
     "link": "https://www.reddit.com/r/PromptEngineering/comments/1m2fhbt/built_a_free_ai_prompt_optimizer_tool_that_helps/",
     "query": "site:reddit.com \"prompt cost\" OR \"token cost\" OR \"context window\" OR \"prompt splitter\" OR \"prompt optimizer\" tool"
   },
   {
     "title": "What would actually be worth paying for in a prompt ...",
-    "snippet": "What would actually be worth paying for in a prompt optimizer? (Asking before I build a Pro tier) · 1. What features would be worth paying for?",
+    "snippet": "What would actually be worth paying for in a prompt optimizer? (Asking before I build a Pro tier). General Discussion.",
     "link": "https://www.reddit.com/r/PromptEngineering/comments/1t0rycr/what_would_actually_be_worth_paying_for_in_a/",
     "query": "site:reddit.com \"prompt cost\" OR \"token cost\" OR \"context window\" OR \"prompt splitter\" OR \"prompt optimizer\" tool"
   },
   {
-    "title": "OpenAI just dropped a free Prompt Optimizer Tool for ...",
-    "snippet": "OpenAI just dropped a free Prompt Optimizer Tool for ChatGPT 5 and it's legit. It refactors your prompt to remove contradictions, tighten ...",
-    "link": "https://www.reddit.com/r/ThinkingDeeplyAI/comments/1mmytgv/openai_just_dropped_a_free_prompt_optimizer_tool/",
+    "title": "I built a \"Typed\" Prompt Optimizer: Get 30% token reduction ...",
+    "snippet": "I built a \"Typed\" Prompt Optimizer: Get 30% token reduction without breaking your logic (99.2% preservation). Tools and Projects ...",
+    "link": "https://www.reddit.com/r/PromptEngineering/comments/1thgrxn/i_built_a_typed_prompt_optimizer_get_30_token/",
     "query": "site:reddit.com \"prompt cost\" OR \"token cost\" OR \"context window\" OR \"prompt splitter\" OR \"prompt optimizer\" tool"
   },
   {
@@ -103,92 +103,32 @@
   },
   {
     "title": "We cut MCP token costs by 92% by not sending tool ...",
-    "snippet": "MCP tools cost 550-1,400 tokens each. Has anyone else hit the context window wall? r/mcp - MCP tools cost 550-1,400 tokens each.",
+    "snippet": "Best tools to save on token cost / usage in 2026? r/AI_Agents. • 6mo ago. Best tools to save on token cost / usage in 2026? 3. 28. Why use MCP ...",
     "link": "https://www.reddit.com/r/AI_Agents/comments/1skmdg2/we_cut_mcp_token_costs_by_92_by_not_sending_tool/",
     "query": "site:reddit.com \"prompt cost\" OR \"token cost\" OR \"context window\" OR \"prompt splitter\" OR \"prompt optimizer\" tool"
   },
   {
-    "title": "I built a \"Typed\" Prompt Optimizer: Get 30% token reduction ...",
-    "snippet": "I built a \"Typed\" Prompt Optimizer: Get 30% token reduction without breaking your logic (99.2% preservation). Tools and Projects ...",
-    "link": "https://www.reddit.com/r/PromptEngineering/comments/1thgrxn/i_built_a_typed_prompt_optimizer_get_30_token/",
+    "title": "Prompt Optimizer skill.md : r/PromptEngineering",
+    "snippet": "name: prompt-optimizer description: This skill helps Claude optimize user prompts for clarity, technical accuracy, and effectiveness before ...",
+    "link": "https://www.reddit.com/r/PromptEngineering/comments/1v8rlie/prompt_optimizer_skillmd/",
     "query": "site:reddit.com \"prompt cost\" OR \"token cost\" OR \"context window\" OR \"prompt splitter\" OR \"prompt optimizer\" tool"
   },
   {
-    "title": "Prompt Optimizer : r/PromptEngineering",
-    "snippet": "Prompt Optimizer. Tools and Projects. Hey everyone,. I got tired of bad AI outputs caused by bad prompts, so I built the tool I wished existed.",
-    "link": "https://www.reddit.com/r/PromptEngineering/comments/1rojetd/prompt_optimizer/",
+    "title": "Prompt Optimizer: Lessons and Leverage",
+    "snippet": "Not in a separate dashboard. Installation is one command: npm install -g mcp-prompt-optimizer. Or run it directly: npx mcp-prompt-optimizer.",
+    "link": "https://www.reddit.com/r/PromptEngineering/comments/1t568g1/prompt_optimizer_lessons_and_leverage/",
     "query": "site:reddit.com \"prompt cost\" OR \"token cost\" OR \"context window\" OR \"prompt splitter\" OR \"prompt optimizer\" tool"
   },
   {
-    "title": "Has anyone calculated the tokens amount of Claude pro ...",
-    "snippet": "I'm going to subscribe to Claude pro, and I looked up their description of the amount of pro available on the official website.：“For example, if you ...",
-    "link": "https://www.reddit.com/r/ClaudeAI/comments/1bhs96y/has_anyone_calculated_the_tokens_amount_of_claude/",
-    "query": "site:reddit.com \"how many tokens\" OR \"token limit\" OR \" Claude context\" OR \"GPT cost\" calculator"
-  },
-  {
-    "title": "Token limits for Claude subscription plans",
-    "snippet": "Token limit reset frequency for Claude ... How many tokens can one use on Claude Pro? r/ClaudeAI. • 1y ago. How many tokens can one use on Claude ...",
-    "link": "https://www.reddit.com/r/claude/comments/1ujejuw/is_there_an_estimated_of_tokens_allowed_for_the/",
-    "query": "site:reddit.com \"how many tokens\" OR \"token limit\" OR \" Claude context\" OR \"GPT cost\" calculator"
-  },
-  {
-    "title": "Claude token limit : r/claude",
-    "snippet": "I had Claude Pro fpr sbout 20 dollars and it was good, but the token limit killed me. So I stopped. Today I saw a video where someone said ...",
-    "link": "https://www.reddit.com/r/claude/comments/1r9pxv5/claude_token_limit/",
-    "query": "site:reddit.com \"how many tokens\" OR \"token limit\" OR \" Claude context\" OR \"GPT cost\" calculator"
-  },
-  {
-    "title": "Rolling hard data on actual token limit changes behind the ...",
-    "snippet": "Rolling hard data on actual token limit changes behind the scenes ... You can easily calculatue an implied cap in the window you're calculating ...",
-    "link": "https://www.reddit.com/r/ClaudeCode/comments/1s54pgc/rolling_hard_data_on_actual_token_limit_changes/",
-    "query": "site:reddit.com \"how many tokens\" OR \"token limit\" OR \" Claude context\" OR \"GPT cost\" calculator"
-  },
-  {
-    "title": "How they work, and how to get the most out of Claude.ai",
-    "snippet": "There is no message limit. Think of each message as having a \"cost\" associated with it, depending on how many tokens you're consuming (we'll go ...",
-    "link": "https://www.reddit.com/r/ClaudeAI/comments/1hxnq9x/usage_limits_and_you_how_they_work_and_how_to_get/",
-    "query": "site:reddit.com \"how many tokens\" OR \"token limit\" OR \" Claude context\" OR \"GPT cost\" calculator"
-  },
-  {
-    "title": "Ok. I counted the tokens and responses in a fresh ...",
-    "snippet": "I find the Token limit unfair for casual users. r/ClaudeAI. • 1y ago. I find the Token limit unfair for casual users. 106. 72. Confirmed that ...",
-    "link": "https://www.reddit.com/r/ClaudeAI/comments/1hv8ybq/ok_i_counted_the_tokens_and_responses_in_a_fresh/",
-    "query": "site:reddit.com \"how many tokens\" OR \"token limit\" OR \" Claude context\" OR \"GPT cost\" calculator"
-  },
-  {
-    "title": "Project knowledge context size limit? : r/ClaudeAI",
-    "snippet": "I switched to Claude AI Pro and it says context window is 200K: https://support.anthropic.com/en/articles/8606394-how-large-is-claude-pro-s-context-window ...",
-    "link": "https://www.reddit.com/r/ClaudeAI/comments/1fs5cl2/project_knowledge_context_size_limit/",
-    "query": "site:reddit.com \"how many tokens\" OR \"token limit\" OR \" Claude context\" OR \"GPT cost\" calculator"
-  },
-  {
-    "title": "What's the best way to estimate token usage before ...",
-    "snippet": "Basically I'm trying to figure out how to manage the size of a chat to maximize the amount of history without exceeding the context window. It seems like ...",
-    "link": "https://www.reddit.com/r/ChatGPTCoding/comments/1j09b68/whats_the_best_way_to_estimate_token_usage_before/",
-    "query": "site:reddit.com \"how many tokens\" OR \"token limit\" OR \" Claude context\" OR \"GPT cost\" calculator"
-  },
-  {
-    "title": "Claude can't tell you how many tokens you have left, but it ...",
-    "snippet": "I was interrogating Claude as to why it doesn’t have access to the current token count, and it began to suggest a python script that could estimate ...",
-    "link": "https://www.reddit.com/r/ClaudeAI/comments/1h2sv85/claude_cant_tell_you_how_many_tokens_you_have/",
-    "query": "site:reddit.com \"how many tokens\" OR \"token limit\" OR \" Claude context\" OR \"GPT cost\" calculator"
-  },
-  {
-    "title": "Does the new 1M context window cost more in token usage ...",
-    "snippet": "My understanding — and I want to sanity-check this — is that now that the 1M window has gone GA, it doesn't necessarily cost more for the same net amount ...",
-    "link": "https://www.reddit.com/r/ClaudeCode/comments/1rsva0y/does_the_new_1m_context_window_cost_more_in_token/",
-    "query": "site:reddit.com \"how many tokens\" OR \"token limit\" OR \" Claude context\" OR \"GPT cost\" calculator"
+    "title": "Prompt Token Counter for OpenAI Models",
+    "snippet": "Online prompt token counter with OpenAI models · Understand token limits: Familiarize yourself with the token limits of the specific OpenAI model you're using.",
+    "link": "https://www.prompttokencounter.com/",
+    "query": "\"AI prompt calculator\" OR \"LLM cost calculator\" OR \"prompt token counter\" free online"
   },
   {
     "title": "Prompt Token Counter — Free Online Tool - ZerofyTools",
     "snippet": "ZerofyTools Prompt Token Counter estimates the number of tokens in any AI prompt and shows the input cost across 6 major models — GPT-4o, GPT-4o mini, o3, ...",
     "link": "https://zerofytools.com/tools/token-counter",
-    "query": "\"AI prompt calculator\" OR \"LLM cost calculator\" OR \"prompt token counter\" free online"
-  },
-  {
-    "title": "LLM Cost Calculator - Free AI API ...",
-    "snippet": "Free online LLM cost calculator. Easily calculate API costs for ChatGPT, Claude and other AI models. Calculate tokens from text. Enter token count manually.",
-    "link": "https://www.lacorte.dev/tools/llm-cost",
     "query": "\"AI prompt calculator\" OR \"LLM cost calculator\" OR \"prompt token counter\" free online"
   },
   {
@@ -198,9 +138,15 @@
     "query": "\"AI prompt calculator\" OR \"LLM cost calculator\" OR \"prompt token counter\" free online"
   },
   {
-    "title": "Prompt Token Counter for OpenAI Models",
-    "snippet": "Online prompt token counter with OpenAI models · Understand token limits: Familiarize yourself with the token limits of the specific OpenAI model you're using.",
-    "link": "https://www.prompttokencounter.com/",
+    "title": "LLM Cost Calculator - Free AI API ...",
+    "snippet": "Free online LLM cost calculator. Easily calculate API costs for ChatGPT, Claude and other AI models. Calculate tokens from text. Enter token count manually.",
+    "link": "https://www.lacorte.dev/tools/llm-cost",
+    "query": "\"AI prompt calculator\" OR \"LLM cost calculator\" OR \"prompt token counter\" free online"
+  },
+  {
+    "title": "LLM cost calculator",
+    "snippet": "Pick a model and describe the job. See cost per request and per month, ranked across models. Use the LLM cost calculatorchevron_right.",
+    "link": "https://www.flowmondo.com/tools/llm-cost-calculator",
     "query": "\"AI prompt calculator\" OR \"LLM cost calculator\" OR \"prompt token counter\" free online"
   },
   {
@@ -210,9 +156,9 @@
     "query": "\"AI prompt calculator\" OR \"LLM cost calculator\" OR \"prompt token counter\" free online"
   },
   {
-    "title": "LLM cost calculator: estimate token and inference costs",
-    "snippet": "An LLM cost calculator estimates your monthly AI spend from three inputs: the model, the average input and output tokens per request, ...",
-    "link": "https://www.cloudzero.com/blog/llm-cost-calculator/",
+    "title": "AI Prompt Token Counter - Chrome Web Store",
+    "snippet": "Item logo image for AI Prompt Token Counter. AI Prompt Token Counter. Created ... Website Email. support@spaceprompts.com. Phone. +66 94 451 2998. Trader.",
+    "link": "https://chromewebstore.google.com/detail/ai-prompt-token-counter/kabhjbigddmanlodabhamcokakmajcmi?hl=en",
     "query": "\"AI prompt calculator\" OR \"LLM cost calculator\" OR \"prompt token counter\" free online"
   },
   {
@@ -222,15 +168,9 @@
     "query": "\"AI prompt calculator\" OR \"LLM cost calculator\" OR \"prompt token counter\" free online"
   },
   {
-    "title": "Free LLM Cost Calculator | Compare AI Model Pricing 2026",
-    "snippet": "Free LLM Cost Calculator ; OpenAI: gpt-oss-20b (batch). OpenAI. $0.02, $0.11 ; OpenAI: GPT-5 Nano (batch). OpenAI. $0.02, $0.20 ; Mistral: Mistral Nemo. Mistral.",
-    "link": "https://zalt.me/tools/llm-cost-calculator",
-    "query": "\"AI prompt calculator\" OR \"LLM cost calculator\" OR \"prompt token counter\" free online"
-  },
-  {
-    "title": "LLM Cost Calculator: Estimate Token Spend and Savings",
-    "snippet": "Free LLM cost calculator. Enter your queries per day and tokens per query to see your yearly token spend and how much you save when your AI runs data-heavy ...",
-    "link": "https://universalbench.dev/tools/llm-cost-calculator",
+    "title": "Token counter and LLM cost calculator - From gravity.fast",
+    "snippet": "Free token counter and LLM cost calculator. Count tokens with OpenAI's o200k tokenizer and compare cost per call and per month on GPT, ...",
+    "link": "https://gravity.fast/tools/token-counter/",
     "query": "\"AI prompt calculator\" OR \"LLM cost calculator\" OR \"prompt token counter\" free online"
   }
 ]
