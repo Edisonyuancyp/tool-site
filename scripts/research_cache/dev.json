@@ -6,15 +6,9 @@
     "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
   },
   {
-    "title": "how do I sell \"proof of engineering skill\" to managers when ...",
-    "snippet": "I'm building SKLD ( https://www.skld.dev ): engineers build a distributed system (e.g. a replicated message broker), push it, and it gets deployed to ...",
-    "link": "https://www.reddit.com/r/SaaS/comments/1ylqgth/solo_founder_b2b_dev_tool_how_do_i_sell_proof_of/",
-    "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
-  },
-  {
-    "title": "[Question] Is it possible to use chrome devtool protocol ...",
-    "snippet": "Has anyone done something like developing your own dev tool? How can I get access to the network tab? I have seen tutorials about making my own ...",
-    "link": "https://www.reddit.com/r/webscraping/comments/155fpji/question_is_it_possible_to_use_chrome_devtool/",
+    "title": "How to know everything about Dev tools : r/webdev",
+    "snippet": "when inspecting and trying to figure out what’s wrong while testing the site , I want to know how to practice this",
+    "link": "https://www.reddit.com/r/webdev/comments/1bs9b9n/how_to_know_everything_about_dev_tools/",
     "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
   },
   {
@@ -24,15 +18,15 @@
     "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
   },
   {
-    "title": "Understanding Chrome Dev Tools as a Non-Tech ...",
-    "snippet": "how do you guys actually market a dev tool? r/SaaS - how do you guys actually market a dev tool? Hiring: Looking for n8n or no-code workflow ...",
-    "link": "https://www.reddit.com/r/SEO/comments/1mo1nrt/understanding_chrome_dev_tools_as_a_nontech/",
+    "title": "[Question] Is it possible to use chrome devtool protocol ...",
+    "snippet": "Has anyone done something like developing your own dev tool? How can I get access to the network tab? I have seen tutorials about making my own ...",
+    "link": "https://www.reddit.com/r/webscraping/comments/155fpji/question_is_it_possible_to_use_chrome_devtool/",
     "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
   },
   {
-    "title": "Built the SFMC dev tool I always wanted to exist",
-    "snippet": "Built the SFMC dev tool I always wanted to exist ... Three weeks ago I asked myself: \"Why does checking which automations write to a specific DE ...",
-    "link": "https://www.reddit.com/r/marketingcloud/comments/1syv3ok/built_the_sfmc_dev_tool_i_always_wanted_to_exist/",
+    "title": "how do I sell \"proof of engineering skill\" to managers when ...",
+    "snippet": "I'm building SKLD ( https://www.skld.dev ): engineers build a distributed system (e.g. a replicated message broker), push it, and it gets deployed to ...",
+    "link": "https://www.reddit.com/r/SaaS/comments/1ylqgth/solo_founder_b2b_dev_tool_how_do_i_sell_proof_of/",
     "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
   },
   {
@@ -42,21 +36,27 @@
     "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
   },
   {
+    "title": "Built the SFMC dev tool I always wanted to exist",
+    "snippet": "Built the SFMC dev tool I always wanted to exist ... Three weeks ago I asked myself: \"Why does checking which automations write to a specific DE ...",
+    "link": "https://www.reddit.com/r/marketingcloud/comments/1syv3ok/built_the_sfmc_dev_tool_i_always_wanted_to_exist/",
+    "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
+  },
+  {
+    "title": "Understanding Chrome Dev Tools as a Non-Tech ...",
+    "snippet": "how do you guys actually market a dev tool? r/SaaS. • 6mo ago ...",
+    "link": "https://www.reddit.com/r/SEO/comments/1mo1nrt/understanding_chrome_dev_tools_as_a_nontech/",
+    "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
+  },
+  {
     "title": "Is there a Dev Tool that visually shows what a screen ...",
     "snippet": "To test accessibility at the moment, I'm using JAWS which means every time I want to test something I have to turn it on, and navigate through to the ...",
     "link": "https://www.reddit.com/r/accessibility/comments/fa2xhz/is_there_a_dev_tool_that_visually_shows_what_a/",
     "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
   },
   {
-    "title": "how do you guys actually market a dev tool? : r/SaaS",
-    "snippet": "ok so i work full time and have a 1 yo, basically zero free time, but somehow spent the last few months building a PR review tool cause i tried coderabbit ...",
-    "link": "https://www.reddit.com/r/SaaS/comments/1u8noka/how_do_you_guys_actually_market_a_dev_tool/",
-    "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
-  },
-  {
-    "title": "How to know everything about Dev tools : r/webdev",
-    "snippet": "when inspecting and trying to figure out what’s wrong while testing the site , I want to know how to practice this",
-    "link": "https://www.reddit.com/r/webdev/comments/1bs9b9n/how_to_know_everything_about_dev_tools/",
+    "title": "I tried to use the event listener breakpoints, it always end ...",
+    "snippet": "Currently learning JS Dev Tool from The Odin Project and doing the Debug JavaScript assignment. I ended up watching this video from Google ...",
+    "link": "https://www.reddit.com/r/learnjavascript/comments/10oof22/currently_learning_js_dev_tool_from_the_odin/",
     "query": "site:reddit.com \"dev calculator\" OR \"dev tool\" how"
   },
   {
@@ -72,21 +72,15 @@
     "query": "\"dev calculator\" \"I wish\" OR \"why doesn't\" OR \"is there a way\""
   },
   {
-    "title": "Bear (@brainofbear) / X",
-    "snippet": "Nice App Dev Calculator... I got an email today from Taylor Moore at ... I have to say I wish I cd justify your biz plan with my company: get the ...",
-    "link": "https://x.com/brainofbear?lang=en",
-    "query": "\"dev calculator\" \"I wish\" OR \"why doesn't\" OR \"is there a way\""
-  },
-  {
     "title": "How to remove .html URL endings and configure redirects ...",
     "snippet": "dev/calculator. But from reading the documentation it seems hosting ... Is there a way to remove the .html extensions in Hosting ...",
     "link": "https://stackoverflow.com/questions/62380765/how-to-remove-html-url-endings-and-configure-redirects-in-firebase",
     "query": "\"dev calculator\" \"I wish\" OR \"why doesn't\" OR \"is there a way\""
   },
   {
-    "title": "A Useless Bug in a Calculator - Limited Interest",
-    "snippet": "I wish it was because it is my favourite basic scientific calculator. I first got it when I went to high school and it has served me well ...",
-    "link": "https://blog.kuiper.dev/calculator-bug",
+    "title": "Bear (@brainofbear) / X",
+    "snippet": "Nice App Dev Calculator... I got an email today from Taylor Moore at ... I have to say I wish I cd justify your biz plan with my company: get the ...",
+    "link": "https://x.com/brainofbear?lang=en",
     "query": "\"dev calculator\" \"I wish\" OR \"why doesn't\" OR \"is there a way\""
   },
   {
@@ -96,9 +90,15 @@
     "query": "\"dev calculator\" \"I wish\" OR \"why doesn't\" OR \"is there a way\""
   },
   {
-    "title": "Class Identity, Gameplay and Mana Management - Shaman",
-    "snippet": "... dev/calculator/uCKv42y01-. Bilgekhan-7285 (Bilgekhan) November 30 ... I wish Healing Stream Totem did more, like buff its healing by 100 ...",
-    "link": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-shaman-feedback-%E2%80%93-class-identity-gameplay-and-mana-management/646626",
+    "title": "I made a free BC buyer calculator that adds up the stuff ...",
+    "snippet": "dev/calculator Hope it helps someone planning for 2026. Other ... I wish someone showed me this breakdown earlier. Buying a home in ...",
+    "link": "https://www.facebook.com/groups/974258659277537/posts/29459944760282213/",
+    "query": "\"dev calculator\" \"I wish\" OR \"why doesn't\" OR \"is there a way\""
+  },
+  {
+    "title": "A Useless Bug in a Calculator - Limited Interest",
+    "snippet": "I wish it was because it is my favourite basic scientific calculator. I first got it when I went to high school and it has served me well ...",
+    "link": "https://blog.kuiper.dev/calculator-bug",
     "query": "\"dev calculator\" \"I wish\" OR \"why doesn't\" OR \"is there a way\""
   },
   {
@@ -108,15 +108,15 @@
     "query": "\"dev calculator\" \"I wish\" OR \"why doesn't\" OR \"is there a way\""
   },
   {
-    "title": "Dev Kit",
-    "snippet": "Freelance Developer Proposal Rate Kit SOW Packages Web Dev Calculator ... I wish they had this kit 20 years ago! Can't wait to hook it up to an APC ...",
-    "link": "https://www.etsy.com/market/dev_kit",
+    "title": "Class Identity, Gameplay and Mana Management - Shaman",
+    "snippet": "... dev/calculator/uCKv42y01-. Bilgekhan-7285 (Bilgekhan) November 30 ... I wish Healing Stream Totem did more, like buff its healing by 100 ...",
+    "link": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-shaman-feedback-%E2%80%93-class-identity-gameplay-and-mana-management/646626",
     "query": "\"dev calculator\" \"I wish\" OR \"why doesn't\" OR \"is there a way\""
   },
   {
-    "title": "Did you know there's a “Golden Couple” rule in Chinese ...",
-    "snippet": "Is there a way to save the chart if useful god (like wood) is not in the chart and not in upcoming luck pillars? Too much earth makes me ...",
-    "link": "https://www.instagram.com/reel/DdWzfOuzIVK/",
+    "title": "Dev Kit",
+    "snippet": "Freelance Developer Proposal Rate Kit SOW Packages Web Dev Calculator ... I wish they had this kit 20 years ago! Can't wait to hook it up to an APC ...",
+    "link": "https://www.etsy.com/market/dev_kit",
     "query": "\"dev calculator\" \"I wish\" OR \"why doesn't\" OR \"is there a way\""
   }
 ]
